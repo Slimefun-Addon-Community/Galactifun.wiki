@@ -20,4 +20,4 @@ Iron Ore | Iron Ingot
 Reinforced Plate | Tungsten Ingot
 
 A Martian
-[[/images/martian.png|A Martian]]F
+[[/images/martian.png|A Martian]]
