@@ -21,3 +21,22 @@ Martians have a 1 out of 64 chance to spawn with the name "The Zerix". This is a
 
 A Martian
 [[/images/martian.png|A Martian]]
+
+## History
+
+Development | Change
+----------- | ------
+3ae4fdb | Added Mars
+223646c | Mars now has granite blocks on its surface and ice + iron ore underground. There is also now a 3 chunk wide canyon running along the x axis
+30a6623 | Mars now has caves and uses terracotta instead of red sandstone underground
+7803a82 | Removed the central Mars canyon
+9359ee3 | Added the Martian
+6b994e8 | Martians now trade properly
+218b266 | Due to a dumb mistake by Seggan, Martians now use completely new code
+0379c6f | Added Iron Ore to Martian trades, Martians now have a 1/64 chance to be called "The Zerix". Martians also spawn more rarely now
+62a9254 | Fixed a Martian dupe bug
+5654af0 | Martian spawns work differently now
+67c44f9 | Mars day length is set to one hour for testing purposes. However, the day length was not changed back
+3e698a2 | Mars day length is fixedC
+5f60788 | Added Reinforced Plate -> Irdium Ingot trade to Martians
+2283651 | Changed the aforementioned trade to Tungsten Ingots as the item has been renamed
