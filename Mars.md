@@ -37,6 +37,6 @@ Development | Change
 62a9254 | Fixed a Martian dupe bug
 5654af0 | Martian spawns work differently now
 67c44f9 | Mars day length is set to one hour for testing purposes. However, the day length was not changed back
-3e698a2 | Mars day length is fixedC
+3e698a2 | Mars day length is fixed
 5f60788 | Added Reinforced Plate -> Irdium Ingot trade to Martians
 2283651 | Changed the aforementioned trade to Tungsten Ingots as the item has been renamed
