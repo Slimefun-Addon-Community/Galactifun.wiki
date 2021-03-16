@@ -19,7 +19,7 @@ Iron Sword | Iron Sword (effectively fixes it)
 Iron Ore | Iron Ingot
 Reinforced Plate | Tungsten Ingot
 
-Martians have a 1 out of 64 change to spawn with the name "The Zerix". This is a reference to one of the developers of the addon.
+Martians have a 1 out of 64 chance to spawn with the name "The Zerix". This is a reference to one of the developers of the addon.
 
 A Martian
 [[/images/martian.png|A Martian]]
