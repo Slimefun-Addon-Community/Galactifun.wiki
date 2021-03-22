@@ -51,7 +51,7 @@ A Skywhale
 Leeches are small hostile mobs that mostly spawn from the Titan King boss. They have a 50% chance of eating an items from your inventory when hitting you. Killing the leech can get you your items back.
 
 ### Titan King
-The Titan King is a boss that is identical to an evoker, but it spawns leeches along with the vexes and goes invisible when using the fang attack. [Here](https://www.youtube.com/watch?v=mgzxkG-p8nY) is a video on the Titan King.
+The Titan King is a boss that is identical to an evoker, but it spawns leeches along with the vexes and goes invisible when using the fang attack. [Here](https://www.youtube.com/watch?v=mgzxkG-p8nY) is a video on the Titan King. Note: projectile weapons are not effective against the Titan King, as it is immune to them; so don't start preparing your power 10 bow to fight this guy.
 
 ## History
 
