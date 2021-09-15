@@ -2,7 +2,7 @@
 
 Here is a list of celestial objects found in Galactifun:
 
-- Venus
+- [Venus](https://github.com/Slimefun-Addon-Community/Galactifun/wiki/Venus)
 - Earth
   - Earth Orbit
   - [The Moon](https://github.com/Slimefun-Addon-Community/Galactifun/wiki/The-Moon)
