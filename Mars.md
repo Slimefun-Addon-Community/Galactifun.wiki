@@ -7,6 +7,11 @@ A view of Mars.
 A cave on Mars. Notice how low the ceiling is.
 [[/images/mars_cave.png|A cave on Mars]]
 
+## Generation
+Mars is hilly, like most other planets. It is mostly composed of terracotta, with occasional square patches of Dry Ice generating between y 1 and 30. Below y 15, about ten percent of blocks are Iron Ore, making it ideal for harvesting huge amounts of Iron. The surface of Mars is composed of Mars Dust, four blocks thick. There is the occasional Fallen Meteor on the surface
+    
+Mars is currently the only planet with caves. Initially, Mars caves were very reminiscent of the giant Minecraft 1.18 noise caves, however, in an attempt to replicate spaghetti caves, they were made to generate along 3D Simplex noise borders. This did not work as planned, as they generated very wide and low, but the developer decided to keep their uniqueness. After a little more tweaking, they were turned into the Mars caves we know and love today.
+
 ## Mobs
 ### Martian
 There is only one mob native to Mars, the Martian. These are hostile mobs that spawn in dark places. What is unique about them is that they can be traded with. To trade with one, right click it with the item to offer. Here's a full table of their (current) trades:
@@ -24,19 +29,6 @@ A Martian
 
 ## History
 
-Development | Change
------------ | ------
-3ae4fdb | Added Mars
-223646c | Mars now has granite blocks on its surface and ice + iron ore underground. There is also now a 3 chunk wide canyon running along the x axis
-30a6623 | Mars now has caves and uses terracotta instead of red sandstone underground
-7803a82 | Removed the central Mars canyon
-9359ee3 | Added the Martian
-6b994e8 | Martians now trade properly
-218b266 | Due to a dumb mistake by Seggan, Martians now use completely new code
-0379c6f | Added Iron Ore to Martian trades, Martians now have a 1/64 chance to be called "The Zerix". Martians also spawn more rarely now
-62a9254 | Fixed a Martian dupe bug
-5654af0 | Martian spawns work differently now
-67c44f9 | Mars day length is set to one hour for testing purposes. However, the day length was not changed back
-3e698a2 | Mars day length is fixed
-5f60788 | Added Reinforced Plate -> Irdium Ingot trade to Martians
-2283651 | Changed the aforementioned trade to Tungsten Ingots as the item has been renamed
+Build | Change
+----- | ------
+1 | Added Mars
